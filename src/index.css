@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-cyan: #00f3ff;
+  --color-neon-purple: #b026ff;
+  --color-neon-pink: #ff007f;
+  --color-neon-green: #00ff66;
+  --color-neon-yellow: #ffea00;
+  --color-bg-dark: #05050a;
+  --color-bg-panel: rgba(15, 15, 20, 0.6);
+  --color-bg-glass: rgba(255, 255, 255, 0.03);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-dark text-white font-sans antialiased overflow-x-hidden m-0 p-0 min-h-screen;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-bg-panel backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.3)];
+  }
+  
+  .glass-card {
+    @apply bg-bg-glass backdrop-blur-lg border border-white/5 rounded-2xl transition-all duration-300 hover:border-white/20 hover:bg-white/5;
+  }
+
+  .neon-text-cyan {
+    text-shadow: 0 0 8px rgba(0, 243, 255, 0.8), 0 0 16px rgba(0, 243, 255, 0.4);
+  }
+
+  .neon-shadow-cyan {
+    box-shadow: 0 0 10px rgba(0, 243, 255, 0.5), inset 0 0 10px rgba(0, 243, 255, 0.2);
+    border-color: var(--color-neon-cyan);
+  }
+
+  .neon-text-purple {
+    text-shadow: 0 0 8px rgba(176, 38, 255, 0.8), 0 0 16px rgba(176, 38, 255, 0.4);
+  }
+
+  .neon-shadow-purple {
+    box-shadow: 0 0 10px rgba(176, 38, 255, 0.5), inset 0 0 10px rgba(176, 38, 255, 0.2);
+    border-color: var(--color-neon-purple);
+  }
+
+  .neon-text-pink {
+    text-shadow: 0 0 8px rgba(255, 0, 127, 0.8), 0 0 16px rgba(255, 0, 127, 0.4);
+  }
+
+  .neon-shadow-pink {
+    box-shadow: 0 0 10px rgba(255, 0, 127, 0.5), inset 0 0 10px rgba(255, 0, 127, 0.2);
+    border-color: var(--color-neon-pink);
+  }
+
+  .neon-shadow-green {
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.5), inset 0 0 10px rgba(0, 255, 102, 0.2);
+    border-color: var(--color-neon-green);
+  }
+
+  .neon-shadow-yellow {
+    box-shadow: 0 0 10px rgba(255, 234, 0, 0.5), inset 0 0 10px rgba(255, 234, 0, 0.2);
+    border-color: var(--color-neon-yellow);
+  }
+}
+
+/* Custom Scrollbar for a futuristic feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neon-cyan);
+}
