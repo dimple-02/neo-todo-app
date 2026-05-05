@@ -1,63 +1,91 @@
 <div align="center">
-  <h1>🌌 NeonTask</h1>
-  <p><b>A visually stunning, cyberpunk-inspired task management application featuring true 3D spatial depth, immersive glassmorphism, and dynamic neon glows.</b></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00f3ff&height=200&section=header&text=NeonTask&fontSize=60&fontColor=ffffff&animation=twinkling&desc=A%203D%20Futuristic%20To-Do%20Experience&descAlignY=70&descAlign=50" alt="NeonTask Header" />
 </div>
 
-<br />
+<div align="center">
+
+[![React](https://img.shields.io/badge/React-19.2-00f3ff?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-8.0-b026ff?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.2-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Three.js](https://img.shields.io/badge/Three.js-Fiber-black?style=for-the-badge&logo=three.js&logoColor=white)](https://threejs.org/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-12.3-ff007f?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
+
+*Elevate your productivity with an immersive, cyberpunk-inspired task management experience.*
+
+[Features](#-features) • [Installation](#-installation) • [Customization](#-customization)
+
+</div>
+
+<br/>
+
+## 🌌 The Vision
+
+**NeonTask** isn't just another to-do list. It is designed to feel like an interface pulled straight out of a sci-fi movie. By combining **React Three Fiber** for a true spatial 3D background with **Framer Motion** for liquid-smooth UI interactions, it offers a visually breathtaking way to track your daily goals.
+
+<br/>
 
 ## ✨ Features
 
-- **Immersive 3D Background**: Built with React Three Fiber, featuring floating, slowly rotating geometric shapes to create an authentic sense of spatial depth.
-- **Glassmorphism UI**: Beautiful frosted glass panels with dynamic light refraction and neon borders.
-- **Fluid Animations**: Silky smooth transitions, layout changes, and hover effects powered by Framer Motion.
-- **Priority Labeling**: Classify your tasks with vibrant, color-coded neon indicators (Low: Green, Medium: Yellow, High: Pink).
-- **Persistent Storage**: Never lose your tasks; everything is saved locally via browser `localStorage`.
-- **Responsive Design**: Looks great on desktop and mobile.
+> **Immersive 3D Environment**  
+> Slowly rotating, wireframe geometric objects (icosahedrons, octahedrons) float seamlessly behind your tasks, providing genuine depth and parallax effects.
 
-## 🛠️ Tech Stack
+> **Glassmorphism UI**  
+> Stunning frosted glass panels with dynamic light refraction, backdrop blurring, and sleek neon borders.
 
-- **Framework**: [React](https://react.dev/) + [Vite](https://vitejs.dev/)
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **3D Engine**: [Three.js](https://threejs.org/) & [@react-three/fiber](https://docs.pmnd.rs/react-three-fiber/)
-- **Icons**: [Lucide React](https://lucide.dev/)
+> **Fluid Animations**  
+> Every interaction feels alive. Silky smooth transitions, layout changes, and hover effects power the entire experience using `AnimatePresence`.
 
-## 🚀 Getting Started
+> **Neon Priority Labeling**  
+> Classify your tasks with vibrant, glowing indicators:
+> - 🟢 **Low** (Neon Green)
+> - 🟡 **Medium** (Neon Yellow)
+> - 💖 **High** (Neon Pink)
 
-Follow these steps to run the application locally:
+> **Persistent Local Storage**  
+> Your tasks are never lost. Everything saves automatically and instantly to your browser's local storage.
 
-1. **Navigate to the project directory**:
-   ```bash
-   cd to-do-app
-   ```
+<br/>
 
-2. **Install the dependencies**:
-   ```bash
-   npm install
-   ```
+## 🚀 Installation & Setup
 
-3. **Start the development server**:
-   ```bash
-   npm run dev
-   ```
+Ready to enter the neon realm? Follow these steps:
 
-4. **Open in Browser**:
-   Open [http://localhost:5173/](http://localhost:5173/) in your favorite browser.
+```bash
+# 1. Navigate to the directory
+cd to-do-app
 
-## 🎨 Customizing the Theme
+# 2. Install all dependencies
+npm install
 
-You can easily adjust the neon colors and themes! Just open `src/index.css` and tweak the variables under the `@theme` directive:
+# 3. Ignite the development server
+npm run dev
+```
+
+> **Note**: Once running, open [http://localhost:5173/](http://localhost:5173/) in your browser to experience the app.
+
+<br/>
+
+## 🎨 Customization
+
+NeonTask is built with **Tailwind CSS v4**. You can instantly change the entire vibe of the app by tweaking the CSS variables.
+
+Open `src/index.css` and find the `@theme` block:
 
 ```css
 @theme {
   --color-neon-cyan: #00f3ff;
   --color-neon-purple: #b026ff;
   --color-neon-pink: #ff007f;
-  /* Add your own colors! */
+  --color-neon-green: #00ff66;
+  --color-neon-yellow: #ffea00;
+  
+  /* Change these values to create your own aesthetic! */
 }
 ```
 
----
+<br/>
+
 <div align="center">
-  <p><i>Built with ❤️ and glowing pixels.</i></p>
+  <p><i>Crafted with ❤️ and glowing pixels.</i></p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=b026ff&height=100&section=footer" width="100%" />
 </div>
